@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akuavan</title>
+
+<style>
+:root{
+  --primary:#0ea5a4;
+  --dark:#0f172a;
+  --light:#f8fafc;
+  --card:#ffffff;
+}
+
+*{
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  margin:0;
+  background:var(--light);
+  color:#1e293b;
+  line-height:1.6;
+}
+
+header{
+  background:var(--primary);
+  color:white;
+  padding:1.2rem 2rem;
+}
+
+header h1{margin:0}
+
+nav{
+  display:flex;
+  gap:1rem;
+  margin-top:.5rem;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.hero{
+  padding:3rem 2rem;
+  background:linear-gradient(135deg,#0ea5a4,#22d3ee);
+  color:white;
+  text-align:center;
+}
+
+.container{
+  padding:2rem;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.5rem;
+}
+
+.card{
+  background:var(--card);
+  border-radius:14px;
+  padding:1.2rem;
+  box-shadow:0 6px 15px rgba(0,0,0,.08);
+}
+
+.card img{
+  width:100%;
+  border-radius:12px;
+  margin-bottom:.8rem;
+}
+
+.card h3{
+  color:var(--primary);
+  margin:.3rem 0;
+}
+
+.price{
+  font-weight:bold;
+  color:#065f46;
+}
+
+button{
+  background:var(--primary);
+  border:none;
+  color:white;
+  padding:.6rem 1rem;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+button:hover{opacity:.9}
+
+footer{
+  background:#e2e8f0;
+  text-align:center;
+  padding:1rem;
+  margin-top:2rem;
+}
+
+@media(max-width:600px){
+  header, .hero{text-align:center}
+  nav{justify-content:center}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Akuavan</h1>
+  <p>Budidaya & Penjualan Ikan Air Tawar</p>
+  <nav>
+    <a href="#produk">Produk</a>
+    <a href="#pesan">Pemesanan</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Ikan Segar Langsung dari Kolam</h2>
+  <p>Kualitas terjaga • Harga bersaing • Pelayanan mudah</p>
+</section>
+
+<main class="container" id="produk">
+
+  <section class="card">
+    <img src="https://via.placeholder.com/400x250?text=Ikan+Nila" alt="Ikan Nila">
+    <h3>Ikan Nila</h3>
+    <p class="price">Rp 35.000 / Kg</p>
+    <button>Pesan</button>
+  </section>
+
+  <section class="card">
+    <img src="https://via.placeholder.com/400x250?text=Ikan+Lele" alt="Ikan Lele">
+    <h3>Ikan Lele</h3>
+    <p class="price">Rp 27.000 / Kg</p>
+    <button>Pesan</button>
+  </section>
+
+  <section class="card">
+    <img src="https://via.placeholder.com/400x250?text=Ikan+Gurameh" alt="Ikan Gurameh">
+    <h3>Ikan Gurameh</h3>
+    <p class="price">Rp 48.000 / Kg</p>
+    <button>Pesan</button>
+  </section>
+
+</main>
+
+<section class="container" id="pesan">
+  <div class="card">
+    <h3>Form Pemesanan</h3>
+    <input type="text" placeholder="Nama">
+    <input type="number" placeholder="Jumlah (Kg)">
+    <button>Pesan Sekarang</button>
+  </div>
+</section>
+
+<section class="container" id="kontak">
+  <div class="card">
+    <h3>Kontak & Alamat</h3>
+    <p>
+      <strong>Ivanalian</strong><br>
+      📞 085174368982
+    </p>
+    <p>
+      📍 Jln Jendral Sutoyo Gg 1 RT 3 RW 8
+    </p>
+    <a href="https://wa.me/6285174368982" target="_blank">
+      <button>Chat WhatsApp</button>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Akuavan | Segar & Terpercaya</p>
+</footer>
+
+</body>
+</html>
